@@ -6,8 +6,7 @@ export default function NewsLetter() {
   const [showOverlay, setShowOverlay] = useState(false);
 
   const pages = [
-    './christmas-2025-1.webp',
-    './christmas-2025-2.webp'
+    './PCAT-2026-Newsletter.webp'
   ];
 
   return (
